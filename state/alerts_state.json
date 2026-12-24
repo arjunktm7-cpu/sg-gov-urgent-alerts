@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "created_at_sgt": "2026-12-24T11:01:28+08:00",
+  "last_checked_at_sgt": "2026-12-24T11:01:30+08:00",
+  "alerts": [
+    {
+      "canonical_id": "safety-20261224-e22aeec0a23e",
+      "agency_acronym": "SPF",
+      "category": "Safety",
+      "title": "Man Shot In Incident Involving Private Bus Along Expressways",
+      "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261224_man-shot-in-incident-involving-private-bus-along-expressways",
+      "first_alerted_at_sgt": "2026-12-24T11:01:28+08:00",
+      "last_updated_at_sgt": "2026-12-24T00:00:00+08:00",
+      "facts_fingerprint": "b43fba2b51e6bf9a",
+      "severity_level": 1,
+      "status": "baseline_preexisting",
+      "source_urls": [
+        "https://www.police.gov.sg/media-hub/news/2026/12/20261224_man-shot-in-incident-involving-private-bus-along-expressways"
+      ],
+      "facts_summary": "Singapore Police Force issued an official safety update: Man Shot In Incident Involving Private Bus Along Expressways."
+    },
+    {
+      "canonical_id": "weather-20261223-6512e021c7bc",
+      "agency_acronym": "PUB",
+      "category": "Weather",
+      "title": "[Risk of Flash Floods] Due to heavy rain, please avoid this location for the next 1 hour: Junction of Gul Avenue and Gul Circle [16:07 hours",
+      "url": "https://t.me/pubfloodalerts/1762",
+      "first_alerted_at_sgt": "2026-12-24T11:01:28+08:00",
+      "last_updated_at_sgt": "2026-12-23T16:09:09+08:00",
+      "facts_fingerprint": "c48c5bec67d452de",
+      "severity_level": 1,
+      "status": "baseline_preexisting",
+      "source_urls": [
+        "https://t.me/pubfloodalerts/1762"
+      ],
+      "facts_summary": "[Risk of Flash Floods] Due to heavy rain, please avoid this location for the next 1 hour: Junction of Gul Avenue and Gul Circle [16:07 hours]"
+    },
+    {
+      "canonical_id": "scam-cyber-20261223-d02cedf57003",
+      "agency_acronym": "CSA",
+      "category": "Scam & Cyber",
+      "title": "Open Letter from the Commissioner of Cybersecurity to Leaders of Organisations in Singapore on the Cyber Threat",
+      "url": "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/",
+      "first_alerted_at_sgt": "2026-12-24T11:01:28+08:00",
+      "last_updated_at_sgt": "2026-12-23T00:00:00+08:00",
+      "facts_fingerprint": "c9c8b0156e1dd41f",
+      "severity_level": 1,
+      "status": "baseline_preexisting",
+      "source_urls": [
+        "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/"
+      ],
+      "facts_summary": "Amid escalating cyber threats and a heightened National Cyber Threat Alert Level, the Commissioner of Cybersecurity urges all organisations in Singapore to strengthen their cyber defences immediately."
+    }
+  ]
+}
