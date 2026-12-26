@@ -1,8 +1,24 @@
 {
   "schema_version": 1,
   "created_at_sgt": "2026-12-24T11:01:28+08:00",
-  "last_checked_at_sgt": "2026-12-24T11:01:30+08:00",
+  "last_checked_at_sgt": "2026-12-27T07:38:47+08:00",
   "alerts": [
+    {
+      "canonical_id": "weather-20261227-cf03fa2d9c9f",
+      "agency_acronym": "PUB",
+      "category": "Weather",
+      "title": "Heavy rain expected over many areas of Singapore from 08:00 hours to 09:30 hours.",
+      "url": "https://t.me/pubfloodalerts/1765",
+      "first_alerted_at_sgt": "2026-12-27T07:38:44+08:00",
+      "last_updated_at_sgt": "2026-12-27T07:14:13+08:00",
+      "facts_fingerprint": "22c445240424377b",
+      "severity_level": 1,
+      "status": "alerted",
+      "source_urls": [
+        "https://t.me/pubfloodalerts/1765"
+      ],
+      "facts_summary": "Heavy rain expected over many areas of Singapore from 08:00 hours to 09:30 hours. [Issued by NEA, 07:05 hours]"
+    },
     {
       "canonical_id": "safety-20261224-e22aeec0a23e",
       "agency_acronym": "SPF",
