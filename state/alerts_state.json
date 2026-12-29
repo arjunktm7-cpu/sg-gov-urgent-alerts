@@ -1,8 +1,24 @@
 {
   "schema_version": 1,
   "created_at_sgt": "2026-12-24T11:01:28+08:00",
-  "last_checked_at_sgt": "2026-12-29T12:40:23+08:00",
+  "last_checked_at_sgt": "2026-12-29T21:20:31+08:00",
   "alerts": [
+    {
+      "canonical_id": "transport-20261229-88f7549c2ab1",
+      "agency_acronym": "LTA",
+      "category": "Transport",
+      "title": "Alternative Route Section of road closed from Tampines Viaduct TPE(PIE) Exit 2A → Upp Changi Rd East (Simei Rd) → Upp Changi",
+      "url": "https://onemotoring.lta.gov.sg",
+      "first_alerted_at_sgt": "2026-12-29T21:20:27+08:00",
+      "last_updated_at_sgt": "2026-12-29T19:20:15+08:00",
+      "facts_fingerprint": "3628b2972b6fd1a6",
+      "severity_level": 1,
+      "status": "alerted",
+      "source_urls": [
+        "https://onemotoring.lta.gov.sg"
+      ],
+      "facts_summary": "One-stop hub for motoring information and digital services provided by the Land Transport Authority (LTA) of Singapore."
+    },
     {
       "canonical_id": "safety-20261229-3c0a46cab60c",
       "agency_acronym": "SPF",
