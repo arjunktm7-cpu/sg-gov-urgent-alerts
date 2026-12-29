@@ -1,8 +1,24 @@
 {
   "schema_version": 1,
   "created_at_sgt": "2026-12-24T11:01:28+08:00",
-  "last_checked_at_sgt": "2026-12-27T12:40:20+08:00",
+  "last_checked_at_sgt": "2026-12-29T12:40:23+08:00",
   "alerts": [
+    {
+      "canonical_id": "safety-20261229-3c0a46cab60c",
+      "agency_acronym": "SPF",
+      "category": "Safety",
+      "title": "Appeal For Information – Mr Tan Thian Chye",
+      "url": "https://www.police.gov.sg",
+      "first_alerted_at_sgt": "2026-12-29T12:40:20+08:00",
+      "last_updated_at_sgt": "2026-12-29T12:17:13+08:00",
+      "facts_fingerprint": "2da017a07a349365",
+      "severity_level": 1,
+      "status": "alerted",
+      "source_urls": [
+        "https://www.police.gov.sg"
+      ],
+      "facts_summary": "Appeal For Information – Mr Tan Thian Chye Singapore Police Force"
+    },
     {
       "canonical_id": "weather-20261227-93d4f2baaedf",
       "agency_acronym": "PUB",
