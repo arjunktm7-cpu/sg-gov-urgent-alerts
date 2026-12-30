@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "created_at_sgt": "2026-12-24T11:01:28+08:00",
-  "last_checked_at_sgt": "2026-12-30T08:09:14+08:00",
+  "last_checked_at_sgt": "2026-12-30T09:56:29+08:00",
   "alerts": [
     {
       "canonical_id": "health-food-20261230-45611f6bc2bf",
@@ -50,6 +50,22 @@
         "https://www.police.gov.sg"
       ],
       "facts_summary": "Appeal For Information – Mr Tan Thian Chye Singapore Police Force"
+    },
+    {
+      "canonical_id": "safety-20261229-61c3d813bf7c",
+      "agency_acronym": "SPF",
+      "category": "Safety",
+      "title": "Appeal For Information Mr Ong Zhi Ang Marco",
+      "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261229_appeal_for_information_mr_ong_zhi_ang_marco",
+      "first_alerted_at_sgt": "2026-12-30T09:56:25+08:00",
+      "last_updated_at_sgt": "2026-12-29T00:00:00+08:00",
+      "facts_fingerprint": "53487c6666a89349",
+      "severity_level": 1,
+      "status": "alerted",
+      "source_urls": [
+        "https://www.police.gov.sg/media-hub/news/2026/12/20261229_appeal_for_information_mr_ong_zhi_ang_marco"
+      ],
+      "facts_summary": "The Police are appealing for information on the whereabouts of 13-year-old Mr Ong Zhi Ang, Marco, who was last seen in the vicinity of Block 79C Toa Payoh Central on 3 December 2026 at about 10.30pm."
     },
     {
       "canonical_id": "weather-20261227-93d4f2baaedf",
