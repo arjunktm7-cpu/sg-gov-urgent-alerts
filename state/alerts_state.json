@@ -1,8 +1,24 @@
 {
   "schema_version": 1,
   "created_at_sgt": "2026-12-24T11:01:28+08:00",
-  "last_checked_at_sgt": "2026-12-30T09:56:29+08:00",
+  "last_checked_at_sgt": "2026-12-31T10:02:07+08:00",
   "alerts": [
+    {
+      "canonical_id": "safety-20261231-1d0626f9c9c3",
+      "agency_acronym": "SPF",
+      "category": "Safety",
+      "title": "Appeal For Information Mr Vaness Chia Jing Hao",
+      "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261231_appeal_for_information_mr_vaness_chia_jing_hao",
+      "first_alerted_at_sgt": "2026-12-31T10:02:04+08:00",
+      "last_updated_at_sgt": "2026-12-31T00:00:00+08:00",
+      "facts_fingerprint": "4cd24d00c0902cd9",
+      "severity_level": 1,
+      "status": "alerted",
+      "source_urls": [
+        "https://www.police.gov.sg/media-hub/news/2026/12/20261231_appeal_for_information_mr_vaness_chia_jing_hao"
+      ],
+      "facts_summary": "The Police are appealing for information of the whereabout of 19-year-old Mr Vaness Chia Jing Hao, who was last seen wearing a cream-coloured shirt with black and white shorts and black sandals, in th"
+    },
     {
       "canonical_id": "health-food-20261230-45611f6bc2bf",
       "agency_acronym": "SFA",
